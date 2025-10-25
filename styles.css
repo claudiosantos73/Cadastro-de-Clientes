@@ -1,0 +1,100 @@
+body { /* ESTILIZA O CORPO DA PÁGINA */
+    font-family: Arial, sans-serif; /* Use a clean, sans-serif font */
+    background-color: #f9f9f9; /* Light background color */
+    color: #000 ; /* Black text color */    
+    margin: 20px; /* Add some margin around the body */
+    padding: 20px; /* Add some padding inside the body */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    border-radius: 8px; /* Rounded corners INCLUIDO */
+    max-width: 800px; /* Limite da largura máxima INCLUIDO */
+    margin-left: auto; /* Centraliza horizontalmente INCLUIDO */
+    margin-right: auto; /* Centraliza horizontalmente INCLUIDO */
+}
+
+h1, h2 { /* ESTILIZA OS TÍTULOS H1 e H2 */
+    color: #333; /* cor mais escura para os títulos h1 e h2 */
+    text-align: center; /* Centraliza os títulos */
+}
+
+form { /* ESTILIZA O FORMULÁRIO */
+    margin-bottom: 20px; /* Espaço abaixo do formulário */
+    padding: 20px; /* Espaço interno do formulário */
+    background-color: #f5f2f2; /* Fundo branco para o formulário */
+    border: 1px solid #ddd; /* Borda leve INCLUIDO */
+    border-radius: 8px; /* Bordas arredondadas INCLUIDO */ 
+    max-width: 400px; /* Limite da largura máxima INCLUIDO */
+    margin-left: auto; /* Centraliza horizontalmente INCLUIDO */
+    margin-right: auto; /* Centraliza horizontalmente INCLUIDO */
+}
+
+label { /* ESTILIZA OS RÓTULOS */
+    display: inline-block; /* Faz os rótulos ficarem em linha */
+    width: 150px; /* Largura fixa para alinhar os rótulos */
+}
+
+input, select, textarea { /* ESTILIZA OS CAMPOS DE ENTRADA */
+    padding: 5px; /* Espaço interno */
+    width: 400px; /* Largura maior para melhor usabilidade */
+    margin-bottom: 10px; /* Espaço abaixo de cada campo */   
+}
+
+button { /* ESTILIZA OS BOTÕES */
+    background-color: #4CAF50; /* Cor de fundo verde */
+    color: white; /* Cor do texto branca */
+    border: none; /* Remove a borda padrão */
+    padding: 8px 16px; /* Espaçamento interno aumentado */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+    margin-right: 10px; /* Espaço entre botões */
+    margin-top: 2px; /* Pequeno ajuste no margin-top INCLUIDO */
+    margin-bottom: 2px; /* Pequeno ajuste no margin-bottom INCLUIDO */
+}
+
+button:hover { /* EFEITO AO PASSAR O MOUSE SOBRE O BOTÃO */
+    background-color: #45a049; /* Cor de fundo mais escura no hover */
+    border-radius: 5px; /* Bordas arredondadas no hover INCLUIDO */
+    margin-bottom: 4px; /* Pequeno ajuste no margin-bottom no hover INCLUIDO */
+    margin-top: 4px; /* Pequeno ajuste no margin-top no hover INCLUIDO */
+}
+
+#busca { /* ESTILIZA O CAMPO DE BUSCA */
+    width: 300px; /* Largura do campo de busca */
+    padding: 5px; /* Espaço interno */
+    margin-bottom: 10px; /* Espaço abaixo do campo de busca */
+    display: block; /* Faz o campo de busca ocupar uma linha inteira INCLUIDO */
+    max-width: 400px; /* Limite da largura máxima INCLUIDO */
+    margin-left: auto; /* Centraliza horizontalmente INCLUIDO */
+    margin-right: auto; /* Centraliza horizontalmente INCLUIDO */
+}
+
+table { /* ESTILIZA A TABELA que tem nome do paciente e seus dados */
+    width: 100%; /* Ocupa toda a largura disponível */
+    border-collapse: collapse; /* Remove espaços entre as células */
+    margin-top: 10px; /* Espaço acima da tabela */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra sutil para a tabela */
+    border-radius: 8px; /* Bordas arredondadas para a tabela */
+    overflow: hidden; /* Garante que as bordas arredondadas funcionem corretamente */
+    background-color: #fff; /* Fundo branco para a tabela */
+    max-width: 800px; /* Limite da largura máxima INCLUIDO */
+    margin-left: auto; /* Centraliza horizontalmente INCLUIDO */
+    margin-right: auto; /* Centraliza horizontalmente INCLUIDO */
+    font-size: 9px; /* Tamanho de fonte um pouco menor para melhor legibilidade INCLUIDO */
+    text-align: left; /* Alinha o texto à esquerda para melhor legibilidade INCLUIDO */
+    color: #000; /* Cor do texto preta para melhor legibilidade INCLUIDO */
+}
+
+th { /* ESTILIZA OS CABEÇALHOS DA TABELA */
+    background-color: #f2f2f2; /* Fundo cinza claro para os cabeçalhos */
+    font-weight: bold; /* Negrito para os cabeçalhos INCLUIDO */
+    font-size: 9px; /* Tamanho de fonte um pouco menor para melhor legibilidade INCLUIDO */
+    color: #000; /* Cor do texto preta para melhor legibilidade INCLUIDO */
+    text-align: left; /* Alinha o texto à esquerda para melhor legibilidade INCLUIDO */
+    border-bottom: 2px solid #ddd; /* Borda mais espessa abaixo dos cabeçalhos */   
+}
+
+th, td { /* ESTILIZA AS CÉLULAS DA TABELA */
+    padding: 10px; /* Espaço interno */
+    text-align: left; /* Alinha o texto à esquerda */
+    border: 1px solid #ddd; /* Borda leve entre as células */
+    font-size: 8px; /* Tamanho de fonte um pouco menor para melhor legibilidade INCLUIDO */
+}
+
